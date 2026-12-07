@@ -1,0 +1,47 @@
+# Environment variables and local overrides
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend dependencies and generated build output
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig*.tsbuildinfo
+
+# Application runtime data
+memory/documents/
+memory/browser_profiles/
+memory/model_settings.json
+memory/application_answers.json
+memory/career_answers.json
+memory/avatars/
+memory/active_cv.json
+memory/profiles.json
+memory/seen_jobs.json
+memory/*.sqlite
+memory/*.sqlite-shm
+memory/*.sqlite-wal
+output/
+tmp/
+
+# Logs and local tooling
+*.log
+.playwright-cli/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
